@@ -1,0 +1,5 @@
+task_id,title,category,priority,deadline,status,created_date
+1,Complete Python capstone,Study,High,2026-12-05,Completed,2026-12-03
+2,Revise Python concepts,Study,Medium,2026-12-04,Pending,2026-12-03
+3,Build portfolio website,Project,High,2026-12-06,Pending,2026-12-03
+4,Organize personal schedule,Personal,Low,2026-12-07,Pending,2026-12-03
